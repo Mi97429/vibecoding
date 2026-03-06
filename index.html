@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop Vibecoding voor het Onderwijs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&family=Syne:wght@400;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon-purple: #bc13fe;
+            --neon-blue: #00f2ff;
+        }
+        body {
+            background-color: #0a0a0c;
+            color: #f0f0f0;
+            font-family: 'Space Grotesk', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2 {
+            font-family: 'Syne', sans-serif;
+            text-transform: uppercase;
+        }
+        .vibe-gradient {
+            background: linear-gradient(135deg, var(--neon-purple), var(--neon-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(188, 19, 254, 0.2);
+        }
+        .glow-button {
+            background: linear-gradient(90deg, var(--neon-purple), var(--neon-blue));
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        .glow-button:hover {
+            box-shadow: 0 0 20px rgba(0, 242, 255, 0.6);
+            transform: scale(1.05);
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .noise {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-12">
+    <div class="noise"></div>
+
+    <main class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <section class="text-center mb-16 relative">
+            <div class="absolute -top-20 -left-20 w-64 h-64 bg-purple-600 rounded-full blur-[120px] opacity-20"></div>
+            <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-blue-600 rounded-full blur-[120px] opacity-20"></div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4 floating vibe-gradient">VibeCoding<br>in de Klas</h1>
+            <p class="text-lg md:text-xl font-light tracking-widest text-gray-400">MAAK VAN JOUW IDEEËN ONDERWIJSTOOLS</p>
+        </section>
+
+        <!-- Intro Explanation -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div class="card p-8 rounded-3xl">
+                <h2 class="text-2xl font-bold mb-4 text-white">Wat betekent dit voor jou?</h2>
+                <p class="text-gray-300 leading-relaxed mb-4">
+                    Vibecoding stelt je in staat om zonder programmeerkennis interactieve tools, quizzen of simulaties te bouwen. Door simpelweg te beschrijven wat je nodig hebt, creëert AI de code voor je. 
+                </p>
+            </div>
+            <div class="card p-8 rounded-3xl border-l-4 border-l-purple-500">
+                <h2 class="text-2xl font-bold mb-4 text-white">De Praktijk</h2>
+                <p class="text-gray-300 leading-relaxed">
+                    Tijdens deze workshop bouwen we samen een educatieve web-app die je direct de volgende dag in je les kan gebruiken. We focussen op de didactische toepassing, niet op ingewikkelde code.
+                </p>
+            </div>
+        </section>
+
+        <!-- Benefits for teachers -->
+        <section class="mb-16 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="bg-white/5 p-6 rounded-2xl text-center border border-white/10">
+                <div class="text-blue-400 text-3xl mb-2">⚡</div>
+                <h3 class="font-bold mb-2">Tijdwinst</h3>
+                <p class="text-xs text-gray-400">Bouw op maat gemaakte tools in minuten, niet in uren.</p>
+            </div>
+            <div class="bg-white/5 p-6 rounded-2xl text-center border border-white/10">
+                <div class="text-purple-400 text-3xl mb-2">🎨</div>
+                <h3 class="font-bold mb-2">Creativiteit</h3>
+                <p class="text-xs text-gray-400">Maak lesmateriaal dat precies aansluit bij jouw leerlingen.</p>
+            </div>
+            <div class="bg-white/5 p-6 rounded-2xl text-center border border-white/10">
+                <div class="text-green-400 text-3xl mb-2">🚀</div>
+                <h3 class="font-bold mb-2">Toekomst</h3>
+                <p class="text-xs text-gray-400">Bereid leerlingen voor op een wereld waar AI de partner is.</p>
+            </div>
+        </section>
+
+        <!-- Details -->
+        <section class="mb-16 card p-10 rounded-3xl text-center">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <span class="block text-sm text-gray-500 uppercase tracking-widest mb-1">Wanneer</span>
+                    <span class="text-2xl font-bold">10 t.e.m. 20 maart</span>
+                </div>
+                <div>
+                    <span class="block text-sm text-gray-500 uppercase tracking-widest mb-1">Locatie</span>
+                    <span class="text-2xl font-bold">Lokaal 7111</span>
+                </div>
+                <div>
+                    <span class="block text-sm text-gray-500 uppercase tracking-widest mb-1">Duur</span>
+                    <span class="text-2xl font-bold">50 min.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Vibe Check -->
+        <section class="mb-16 text-center">
+            <div class="flex flex-col items-center gap-6">
+                <!-- Vervang de '#' hieronder door de echte link naar je inschrijfformulier -->
+                <a href="https://donboscogb.smartschool.be/forms/form/778/cfaa85e6-76aa-42ed-9998-66f1a63a7e9e" class="glow-button px-10 py-4 rounded-full text-black font-bold text-xl uppercase tracking-wider">
+                    Reserveer mijn plek
+                </a>
+            </div>
+        </section>
+
+        <footer class="text-center text-gray-600 text-sm pb-8">
+            <p>Don Bosco Groot-Bijgaarden</p>
+        </footer>
+    </main>
+
+    <script>
+        // Particle effect logic
+        document.addEventListener('mousemove', (e) => {
+            if (Math.random() > 0.95) {
+                const p = document.createElement('div');
+                p.className = "fixed pointer-events-none rounded-full";
+                p.style.left = e.clientX + 'px';
+                p.style.top = e.clientY + 'px';
+                p.style.width = '3px';
+                p.style.height = '3px';
+                p.style.background = Math.random() > 0.5 ? '#bc13fe' : '#00f2ff';
+                document.body.appendChild(p);
+                
+                let opacity = 1;
+                const interval = setInterval(() => {
+                    opacity -= 0.03;
+                    p.style.opacity = opacity;
+                    if (opacity <= 0) {
+                        clearInterval(interval);
+                        p.remove();
+                    }
+                }, 30);
+            }
+        });
+    </script>
+</body>
+</html>
